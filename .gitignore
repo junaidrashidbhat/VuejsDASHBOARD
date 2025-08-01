@@ -1,0 +1,6 @@
+# Node.js
+node_modules/
+.env
+
+# Vue.js build output
+dist/
