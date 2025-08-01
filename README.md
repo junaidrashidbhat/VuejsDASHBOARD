@@ -1,17 +1,20 @@
 
 # Project Overview
-================================================================
-
+====================================
 
 
 # Run Frontend
-cd vue-dashboard
-npm run serve
 # Frontend at http://localhost:8080
 
+1. cd vue-dashboard
+2. npm install
+3. npm run serve
+
+
 # Run Backend
-node server.js
 # Server runs at http://localhost:3000
+1. npm install
+2. node server.js
 
 
 
